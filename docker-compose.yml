@@ -1,0 +1,8 @@
+services:
+  mysql:
+    image: mysql:latest
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_DATABASE: fast-api
+      MYSQL_ROOT_PASSWORD: 1q2w3e4r!
